@@ -1,6 +1,6 @@
 # Roadmap
 
-## Phase 1 — Foundation (complete)
+## Phase 1 — Foundation
 
 - [x] ASP.NET Core 9 project structure
 - [x] Docker + SQL Server 2022 running
@@ -9,7 +9,7 @@
 - [x] Swagger working in both local and Docker environments
 - [x] `.dockerignore` and health check configured
 
-## Phase 2 — Repository & Service layer (complete)
+## Phase 2 — Repository & Service layer
 
 - [x] `IRepository<T>` generic interface
 - [x] `Repository<T>` EF Core implementation
@@ -22,7 +22,7 @@
 - [x] `IAdminService` + `AdminService`
 - [x] All services registered in `Program.cs`
 
-## Phase 3 — API controllers (complete)
+## Phase 3 — API controllers
 
 - [x] `BaseApiController` with shared error handling
 - [x] All DTOs in `Presentation/DTOs/Dtos.cs`
